@@ -1,4 +1,4 @@
-|SBC|SBC Model|OS|OS Version|Notes|
+|SBC|SBC Model|OS|OS Version|State|
 |---|---------|---|----------|-----|
 |Raspberry Pi|2 Model B|Raspbian|Jessie 2016.02.09 Lite|Good|
 |Raspberry Pi|2 Model B|Raspbian|Jessie 2016.03.18 Desktop|Good|
