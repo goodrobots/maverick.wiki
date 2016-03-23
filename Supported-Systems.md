@@ -6,3 +6,4 @@
 |Raspberry Pi|2 Model B|Emlid Raspbian|Navio2 20160212|Good: Tested on RPi but not Navio|
 |Beagle|Bone Black|Ubuntu| Xenial 2016-03-11 eMMC|Good|
 |Beagle|Bone Black|Debian| 8.3 lxqt 2016-01-24|Working, in progress<br>[OS Notes](https://github.com/fnoop/maverick/wiki/OS-Notes:-BeagleBone-Debian-8.3)|
+|Odroid|XU4|?|?|In the Post!|
