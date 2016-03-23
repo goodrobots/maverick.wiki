@@ -3,6 +3,6 @@
 |Raspberry Pi|2 Model B|Raspbian|Jessie 2016.02.09 Lite|Good|
 |Raspberry Pi|2 Model B|Raspbian|Jessie 2016.03.18 Desktop|Good|
 |Raspberry Pi|2 Model B|Ubuntu|Mate 15.10.3 Desktop||
-|Raspberry Pi|2 Model B|Emlid Raspbian|Navio2 20160212||
+|Raspberry Pi|2 Model B|Emlid Raspbian|Navio2 20160212|Good: Tested on RPi but not Navio|
 |Beagle|Bone Black|Ubuntu| Xenial 2016-03-11 eMMC|Good|
-|Beagle|Bone Black|Debian| 8.3 lxqt 2016-01-24||
+|Beagle|Bone Black|Debian| 8.3 lxqt 2016-01-24|Working, in progress|
