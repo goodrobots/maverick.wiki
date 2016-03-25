@@ -7,4 +7,4 @@
 |Raspberry Pi|A+|?|?||
 |Beagle|Bone Black|Ubuntu| Xenial 2016-03-11 eMMC|Good|
 |Beagle|Bone Black|Debian| 8.3 lxqt 2016-01-24|Working, in progress<br>[OS Notes](https://github.com/fnoop/maverick/wiki/OS-Notes:-BeagleBone-Debian-8.3)|
-|Odroid|XU4|Ubuntu|15.10 Mate|Good|
+|Odroid|XU4|Ubuntu|15.10 Mate|Good<br>[OS Notes](https://github.com/fnoop/maverick/wiki/OS-Notes:-Odroid-XU4-Ubuntu-Mate)|
