@@ -5,3 +5,5 @@ Welcome to the maverick-puppet wiki!
 [Supported Peripherals](https://github.com/fnoop/maverick/wiki/Supported-Peripherals)
 
 [Troubleshooting](https://github.com/fnoop/maverick/wiki/Troubleshooting)
+
+[Wishlist](https://github.com/fnoop/maverick/wiki/Wishlist)
