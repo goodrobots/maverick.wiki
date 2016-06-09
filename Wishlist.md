@@ -1,0 +1,4 @@
+The 'Wishlist' is a list of items that would be nice to have in the future and have had an issue raised for, but aren't likely to happen in the near future so are tracked by closing the issue and listing here for reference.  The closed issues can be used for discussion and can be reopened to 'activate' the item.
+
+
+[Add support for mavlink/frsky telemetry #82](https://github.com/fnoop/maverick/issues/82)
