@@ -155,7 +155,7 @@ sys	2m9.000s
 root@odroid:~/maverick# 
 ```
 
-Odroid XU4 flight mode run:
+Odroid XU4 flight mode run (from bootstrap mode):
 ```
 [bootstrap] [mav@odroid ~/software/maverick]$ time maverick --configure --env=flight
 
@@ -238,4 +238,87 @@ real	68m53.418s
 user	13m41.865s
 sys	9m45.860s
 [flight] [mav@odroid ~/software/maverick]$ 
+```
+
+Odroid XU4 dev run (from flight mode):
+```
+[flight] [mav@odroid ~/software/maverick]$ time maverick --configure --env=dev
+
+Maverick - UAV Companion Computer Automation
+
+Environment marker set but is being ignored as --env is set
+Maverick Environment:    dev 
+Proceeding to update system configuration - please be patient, this can take a while..
+Warning: Scope(Class[Maverick_cloud9]): Cloud9 will be compiled and can take a long time, please be patient..
+Warning: Scope(Oncevcsrepo[git-ardupilot]): oncevcsrepo: /srv/maverick/code/ardupilot git repo doesn't exist locally, cloning may take a while..
+Warning: Scope(Maverick_dev::Ardupilot::Fwbuildwaf[sitl_copter]): Ardupilot Firmware: copter will be compiled and can take a while, please be patient
+Warning: Scope(Oncevcsrepo[git-sitl-dronekit-python]): oncevcsrepo: /srv/maverick/code/sitl/dronekit-python git repo doesn't exist locally, cloning may take a while..
+Warning: Scope(Oncevcsrepo[git-red-balloon-finder]): oncevcsrepo: /srv/maverick/code/dronekit-apps/red-balloon-finder git repo doesn't exist locally, cloning may take a while..
+Warning: Scope(Oncevcsrepo[git-precision-landing]): oncevcsrepo: /srv/maverick/code/dronekit-apps/precision-landing git repo doesn't exist locally, cloning may take a while..
+Warning: Scope(Oncevcsrepo[git-cloud9]): oncevcsrepo: /srv/maverick/software/cloud9 git repo doesn't exist locally, cloning may take a while..
+Notice: Compiled catalog for odroid.home in environment dev in 8.32 seconds
+Notice: /Stage[bootstrap]/Base::Maverick/File[/srv/maverick/.environment]/content: content changed '{md5}e325b16aa10bc2b065742595902073cb' to '{md5}e77989ed21758e78331b20e477fc5582'
+Notice: /Stage[bootstrap]/Maverick_puppet::Client/File[/etc/puppet/puppet.conf]/content: content changed '{md5}5704c1e62840301927652a5fbd70d127' to '{md5}7d2a24ed78fbb739478b4086292b5751'
+Notice: /Stage[main]/Maverick_dev::Dronekit/File[/srv/maverick/code/dronekit-apps]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-precision-landing]/File[/srv/maverick/code/dronekit-apps/precision-landing]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-precision-landing]/Vcsrepo[/srv/maverick/code/dronekit-apps/precision-landing]/ensure: Creating repository from present
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-precision-landing]/Vcsrepo[/srv/maverick/code/dronekit-apps/precision-landing]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/var/APM]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/code/sitl]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/Python::Virtualenv[/srv/maverick/code/sitl]/File[/srv/maverick/.virtualenvs/sitl]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/Python::Virtualenv[/srv/maverick/code/sitl]/Exec[python_virtualenv_/srv/maverick/.virtualenvs/sitl]/returns: executed successfully
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/var/log/dev-sitl]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/data/config/dev-sitl.conf]/ensure: defined content as '{md5}1a5cd2881afb7e486ad0f4718cc16206'
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/data/config/dev-sitl.screen.conf]/ensure: defined content as '{md5}942e4da48f65adee917f66832a563678'
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/.virtualenvs/sitl/lib/python2.7/no-global-site-packages.txt]/ensure: removed
+Notice: /Stage[main]/Maverick_dev::Sitl/Oncevcsrepo[git-sitl-dronekit-python]/File[/srv/maverick/code/sitl/dronekit-python]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/Oncevcsrepo[git-sitl-dronekit-python]/Vcsrepo[/srv/maverick/code/sitl/dronekit-python]/ensure: Creating repository from present
+Notice: /Stage[main]/Maverick_dev::Sitl/Oncevcsrepo[git-sitl-dronekit-python]/Vcsrepo[/srv/maverick/code/sitl/dronekit-python]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/srv/maverick/software/maverick/bin/dev-sitl.sh]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/File[/etc/systemd/system/maverick-dev-sitl.service]/ensure: defined content as '{md5}1d6ccbf52672de45c7f9ce5543f2d478'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Package[arduino-core]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Package[genromfs]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Oncevcsrepo[git-ardupilot]/File[/srv/maverick/code/ardupilot]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Package[gawk]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Package[gcc-arm-none-eabi]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Package[gdb-arm-none-eabi]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-red-balloon-finder]/File[/srv/maverick/code/dronekit-apps/red-balloon-finder]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-red-balloon-finder]/Vcsrepo[/srv/maverick/code/dronekit-apps/red-balloon-finder]/ensure: Creating repository from present
+Notice: /Stage[main]/Maverick_dev::Dronekit/Oncevcsrepo[git-red-balloon-finder]/Vcsrepo[/srv/maverick/code/dronekit-apps/red-balloon-finder]/ensure: created
+Notice: /Stage[main]/Base::Console/File[/etc/profile.d/colorprompt.sh]/content: content changed '{md5}af7d5cd81e6b6c78497f8859ede43b80' to '{md5}002bfc2620529412bf165742cbf25cfb'
+Notice: /Stage[main]/Maverick_dev::Sitl/Python::Pip[pip-dronekit-sitl]/Exec[pip_install_pip-dronekit-sitl]/returns: executed successfully
+Notice: /Stage[main]/Maverick_dev::Sitl/Python::Pip[pip-mavproxy-sitl]/Exec[pip_install_pip-mavproxy-sitl]/returns: executed successfully
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Python::Pip[pip-future]/Exec[pip_install_pip-future]/returns: executed successfully
+Notice: /Stage[main]/Maverick_dev::Sitl/Python::Pip[pip-dronekit-sitl-sitl]/Exec[pip_install_pip-dronekit-sitl-sitl]/returns: executed successfully
+Notice: /Stage[main]/Maverick_cloud9/Package[tmux]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_cloud9/Package[libncurses5-dev]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_cloud9/Oncevcsrepo[git-cloud9]/File[/srv/maverick/software/cloud9]/ensure: created
+Notice: /Stage[main]/Maverick_cloud9/Oncevcsrepo[git-cloud9]/Vcsrepo[/srv/maverick/software/cloud9]/ensure: Creating repository from present
+Notice: /Stage[main]/Maverick_cloud9/Oncevcsrepo[git-cloud9]/Vcsrepo[/srv/maverick/software/cloud9]/ensure: created
+Notice: /Stage[main]/Maverick_cloud9/Exec[install-cloud9]/returns: executed successfully
+Notice: /Stage[main]/Maverick_cloud9/Exec[install-cloud9]: Triggered 'refresh' from 1 events
+Notice: /Stage[main]/Maverick_cloud9/File[/srv/maverick/.c9/user.settings]/ensure: created
+Notice: /Stage[main]/Maverick_cloud9/File[/srv/maverick/.c9/state.settings]/ensure: created
+Notice: /Stage[main]/Maverick_cloud9/File[/etc/systemd/system/cloud9.service]/ensure: defined content as '{md5}6912371f00d3e7e58686872ed396256b'
+Notice: /Stage[main]/Maverick_cloud9/Service[cloud9]/ensure: ensure changed 'stopped' to 'running'
+Notice: /Stage[main]/Base::Functions/Exec[maverick-systemctl-daemon-reload]: Triggered 'refresh' from 2 events
+Notice: /Stage[main]/Maverick_dev::Sitl/Service[maverick-dev-sitl]/enable: enable changed 'false' to 'true'
+Notice: /Stage[main]/Maverick_dev::Sitl/Service[maverick-dev-sitl]: Triggered 'refresh' from 4 events
+Notice: /Stage[main]/Maverick_ros::Ros/Service[maverick-mavros-sitl]/ensure: ensure changed 'stopped' to 'running'
+Notice: /Stage[main]/Maverick_ros::Ros/Service[maverick-mavros-fc]/ensure: ensure changed 'stopped' to 'running'
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Oncevcsrepo[git-ardupilot]/Vcsrepo[/srv/maverick/code/ardupilot]/ensure: Creating repository from present
+
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Oncevcsrepo[git-ardupilot]/Vcsrepo[/srv/maverick/code/ardupilot]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Ardupilot/Maverick_dev::Ardupilot::Fwbuildwaf[sitl_copter]/Exec[ardupilotfw_sitl_copter]/returns: executed successfully
+Notice: /Stage[main]/Maverick_dev::Sitl/Maverick_security::Firewall::Firerule[mavproxy-sitl]/Firewall[100 allow mavproxy-sitl access from ]/ensure: created
+Notice: /Stage[main]/Maverick_cloud9/Maverick_security::Firewall::Firerule[cloud9]/Firewall[100 allow cloud9 access from ]/ensure: created
+Notice: /Stage[main]/Maverick_dev::Sitl/Maverick_security::Firewall::Firerule[dev-sitl]/Firewall[100 allow dev-sitl access from ]/ensure: created
+Notice: Finished catalog run in 4189.73 seconds
+
+Maverick finished, happy flying :)
+
+
+real	70m23.170s
+user	20m11.455s
+sys	6m44.575s
 ```
