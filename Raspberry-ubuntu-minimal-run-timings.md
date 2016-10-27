@@ -193,3 +193,16 @@ user	39m18.290s
 sys	3m11.630s
 [dev] [mav@ubuntu-minimal ~]$ 
 ```
+
+```
+[dev] [mav@ubuntu-minimal ~]$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  4.6G   25G  16% /
+devtmpfs        427M     0  427M   0% /dev
+tmpfs           432M     0  432M   0% /dev/shm
+tmpfs           432M  7.3M  424M   2% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           432M     0  432M   0% /sys/fs/cgroup
+/dev/mmcblk0p1   64M   20M   45M  32% /boot
+tmpfs            87M     0   87M   0% /run/user/6789
+```
