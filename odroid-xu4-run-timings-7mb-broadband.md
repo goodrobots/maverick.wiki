@@ -338,3 +338,24 @@ real	5m15.357s
 user	2m9.255s
 sys	0m59.770s
 ```
+
+```
+[dev] [mav@odroid ~]$ time maverick --configure
+
+Maverick - UAV Companion Computer Automation
+
+Environment marker set and is being used to set maverick environment: dev
+Maverick Environment:    dev 
+Proceeding to update system configuration - please be patient, this can take a while..
+Notice: Compiled catalog for odroid.home in environment dev in 7.34 seconds
+Notice: /Stage[main]/Maverick_ros/Service[maverick-mavros-sitl]/ensure: ensure changed 'stopped' to 'running'
+Notice: /Stage[main]/Maverick_ros/Service[maverick-mavros-fc]/ensure: ensure changed 'stopped' to 'running'
+Notice: Finished catalog run in 30.69 seconds
+
+Maverick finished, happy flying :)
+
+
+real	1m1.706s
+user	0m41.255s
+sys	0m16.455s
+```
