@@ -307,3 +307,34 @@ user	20m53.580s
 sys	5m34.545s
 [dev] [mav@odroid ~]$ 
 ```
+
+xu4 run to add ocam support:
+```
+[dev] [mav@odroid ~]$ time maverick --configure
+
+Maverick - UAV Companion Computer Automation
+
+Environment marker set and is being used to set maverick environment: dev
+Maverick Environment:    dev 
+Proceeding to update system configuration - please be patient, this can take a while..
+Warning: Scope(Oncevcsrepo[git-odroid-ocam]): oncevcsrepo: /srv/maverick/software/odroid-ocam git repo doesn't exist locally, cloning may take a while..
+Notice: Compiled catalog for odroid.home in environment dev in 8.43 seconds
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Package[libudev-dev]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Package[libv4l-dev]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Oncevcsrepo[git-odroid-ocam]/File[/srv/maverick/software/odroid-ocam]/ensure: created
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Oncevcsrepo[git-odroid-ocam]/Vcsrepo[/srv/maverick/software/odroid-ocam]/ensure: Creating repository from present
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Oncevcsrepo[git-odroid-ocam]/Vcsrepo[/srv/maverick/software/odroid-ocam]/ensure: created
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Package[qt4-default]/ensure: ensure changed 'purged' to 'present'
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/Exec[ocam-viewer-compile]/returns: executed successfully
+Notice: /Stage[main]/Maverick_baremetal::Peripheral::Ocam/File[/srv/maverick/software/maverick/bin/ocam-viewer]/ensure: created
+Notice: /Stage[main]/Maverick_ros/Service[maverick-mavros-sitl]/ensure: ensure changed 'stopped' to 'running'
+Notice: /Stage[main]/Maverick_ros/Service[maverick-mavros-fc]/ensure: ensure changed 'stopped' to 'running'
+Notice: Finished catalog run in 274.87 seconds
+
+Maverick finished, happy flying :)
+
+
+real	5m15.357s
+user	2m9.255s
+sys	0m59.770s
+```
