@@ -2,4 +2,6 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 
 [Add support for mavlink/frsky telemetry #82](https://github.com/fnoop/maverick/issues/82)
+
 [Rewrite maverick-visiond in flask or some other framework](https://github.com/fnoop/maverick/issues/122)
+
