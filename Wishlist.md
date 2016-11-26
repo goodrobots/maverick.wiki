@@ -5,9 +5,12 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 [Rewrite maverick-visiond in flask or some other framework](https://github.com/fnoop/maverick/issues/122)
 
-[Add support for multigcs](https://github.com/fnoop/maverick/issues/132)
+[Add support for multigcs GCS](https://github.com/fnoop/maverick/issues/132)
 
-[Add support for skysense planner](https://github.com/fnoop/maverick/issues/159)
+[Add support for skysense planner GCS](https://github.com/fnoop/maverick/issues/159)
 
 [Add support for apmplanner2 GCS] (https://github.com/fnoop/maverick/issues/215)
+
+[Add support for qgroundcontrol GCS] (https://github.com/fnoop/maverick/issues/216)
+
 
