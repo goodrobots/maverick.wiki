@@ -9,3 +9,5 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 [Add support for skysense planner](https://github.com/fnoop/maverick/issues/159)
 
+[Add support for apmplanner2 GCS] (https://github.com/fnoop/maverick/issues/215)
+
