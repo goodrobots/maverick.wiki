@@ -13,4 +13,5 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 [Add support for qgroundcontrol GCS] (https://github.com/fnoop/maverick/issues/216)
 
+[Use maverick-visiond somehow with opencv] (https://github.com/fnoop/maverick/issues/114)
 
