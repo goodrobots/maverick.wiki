@@ -15,3 +15,5 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 [Use maverick-visiond somehow with opencv] (https://github.com/fnoop/maverick/issues/114)
 
+[Add tensorflow] (https://github.com/fnoop/maverick/issues/230)
+
