@@ -17,3 +17,5 @@ The 'Wishlist' is a list of items that would be nice to have in the future and h
 
 [Add tensorflow] (https://github.com/fnoop/maverick/issues/230)
 
+[Add TBB support to opencv] (https://github.com/fnoop/maverick/issues/235)
+
